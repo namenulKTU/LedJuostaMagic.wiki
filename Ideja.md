@@ -1,0 +1,2 @@
+ideja kilo pamacius primityvesnes sios idejos versijas youtube puslapyje. matytos versijos naudojosi is anksto nustatytais sviesu sou kurie papildo muzikos klausimo patirti idomiais sviesu efektais 
+musu ideja sukurti led sou su truputi daugiau proto 
